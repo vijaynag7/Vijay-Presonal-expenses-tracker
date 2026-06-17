@@ -1,5 +1,4 @@
-npm install
-npm run devimport React, { useEffect, useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import Header from './components/Header'
 import ExpenseForm from './components/ExpenseForm'
 import ExpenseList from './components/ExpenseList'
@@ -27,10 +26,17 @@ export default function App() {
 
   return (
     <div className="container">
-      <Header />
-      <ExpenseForm onAdd={handleAdd} setFilter={setFilter} />
-      <div className="summary">Total: ₹{total.toFixed(2)}</div>
-      <ExpenseList expenses={filtered} onDelete={handleDelete} />
+      <div className="app-card">
+        <Header />
+        <div className="top-row">
+          <ExpenseForm onAdd={handleAdd} setFilter={setFilter} />
+          <div className="summary">
+            <div className="label">Total</div>
+            <div className="value">₹{total.toFixed(2)}</div>
+          </div>
+        </div>
+        <ExpenseList expenses={filtered} onDelete={handleDelete} />
+      </div>
     </div>
   )
 }

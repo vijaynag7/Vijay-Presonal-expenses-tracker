@@ -4,8 +4,11 @@ export default function ExpenseItem({ expense, onDelete }) {
   return (
     <li className="item">
       <div className="main">
-        <div className="desc">{expense.description}</div>
-        <div className="meta">{expense.category} • {expense.date}</div>
+        <div>
+          <div className="desc">{expense.description}</div>
+          <div className="meta">{expense.date}</div>
+        </div>
+        <div className="badge">{expense.category}</div>
       </div>
       <div className="right">
         <div className="amount">₹{Number(expense.amount).toFixed(2)}</div>
