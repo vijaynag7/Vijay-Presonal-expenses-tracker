@@ -1,5 +1,4 @@
-npm install
-npm run devimport React, { useEffect, useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import Header from './components/Header'
 import ExpenseForm from './components/ExpenseForm'
 import ExpenseList from './components/ExpenseList'
